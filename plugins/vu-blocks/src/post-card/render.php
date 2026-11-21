@@ -16,13 +16,13 @@ if ( null === $scope ) {
 
 [ $attributes, $block, $content ] = $scope;
 
-if ( empty( $attributes['postId'] ) && empty( $block->context['postId'] ) ) {
+if ( empty( $attributes['post']['id'] ) && empty( $block->context['postId'] ) ) {
 	return;
 }
 
 $attrs = [
 	'post' => [
-		'id' => ! empty( $attributes['postId'] ) ? $attributes['postId'] : $block->context['postId'],
+		'id' => ! empty( $attributes['post']['id'] ) ? $attributes['post']['id'] : $block->context['postId'],
 	],
 ];
 

@@ -7,12 +7,15 @@
 	"icon": "index-card",
 	"description": "Block to output a post card.",
 	"keywords": ["post", "card"],
-	"parent": ["core/post-template"],
 	"textdomain": "vu-blocks",
 	"attributes": {
-		"postId": {
-			"type": "integer",
-			"default": 0
+		"post": {
+			"type": "object",
+			"default": {
+				"id": 0,
+				"name": "",
+				"type": ""
+			}
 		}
 	},
 	"supports": {
