@@ -188,7 +188,6 @@ class BlockEditor extends BaseAbstract {
 			'core/term-name',
 			'core/terms-query',
 			'core/verse',
-			'core/video',
 			'rank-math/faq-block',
 			'rank-math/howto-block',
 			'rank-math/rich-snippet',
