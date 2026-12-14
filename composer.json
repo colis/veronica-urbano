@@ -34,7 +34,8 @@
 		"php": ">=8.4.28",
 		"johnbillion/extended-cpts": "^5.1",
 		"league/container": "^5.0",
-		"wpackagist-plugin/safe-svg": "^2.5"
+		"wpackagist-plugin/safe-svg": "^2.5",
+		"wpackagist-plugin/jetpack": "^16.4"
 	},
 	"require-dev": {
 		"dealerdirect/phpcodesniffer-composer-installer": "^1.0.0",
@@ -43,8 +44,7 @@
 		"squizlabs/php_codesniffer": "^3.13.6",
 		"wp-coding-standards/wpcs": "dev-develop",
 		"wpackagist-plugin/query-monitor": "^4.1",
-		"wpackagist-plugin/regenerate-thumbnails": "^3.1.3",
-		"wpackagist-plugin/jetpack": "^16.4"
+		"wpackagist-plugin/regenerate-thumbnails": "^3.1.3"
 	},
 	"scripts": {
 		"lint:phpcs": [
