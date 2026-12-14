@@ -5,9 +5,7 @@ const themeAssets = '/themes/vu/assets';
 const config = {
 	plugins: [
 		require('autoprefixer'),
-		require('cssnano')({
-			preset: 'default',
-		}),
+		require('cssnano'),
 		require('@csstools/postcss-global-data')({
 			files: [
 				path.join(

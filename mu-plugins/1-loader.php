@@ -7,7 +7,9 @@ if ( ! is_readable( __DIR__ . '/vendor/autoload.php' ) ) {
 require_once __DIR__ . '/vendor/autoload.php';
 
 // Load vu-mu-plugins here!
-$vu_mu_plugins = [];
+$vu_mu_plugins = [
+	'/security/security.php',
+];
 
 foreach ( $vu_mu_plugins as $plugin_path ) {
 

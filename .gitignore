@@ -168,6 +168,7 @@ themes/vu/dist/
 # All plugins, except project specific (the rest should be handled by composer)
 mu-plugins/*
 !mu-plugins/1-loader.php
+!mu-plugins/security
 plugins/*
 !plugins/vu-*/
 plugins/vu-*/dist
